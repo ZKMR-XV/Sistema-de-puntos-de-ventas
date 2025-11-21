@@ -1,1 +1,1 @@
-# Sistema-de-puntos-de-ventas
+# Sistema-de-tickets-de-soporte-técnico.
